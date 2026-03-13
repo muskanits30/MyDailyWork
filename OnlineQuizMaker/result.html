@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Your Quiz Result</h1>
+
+    <h2 id="score"></h2>
+
+    <a href="index.html" class="btn">Go Home</a>
+</div>
+
+<script>
+let score = localStorage.getItem("score");
+document.getElementById("score").innerText = "Your Score: " + score;
+</script>
+
+</body>
+</html>
